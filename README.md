@@ -166,6 +166,15 @@ Project-authored material offered under the [HookyMod Noncommercial License 1.0]
 
 Third-party components retain their own licenses and notices, and prior rights validly granted under other terms are not revoked. The license text governs this summary. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [PROVENANCE.md](docs/PROVENANCE.md) for credits, format references and the limits of the dependency audit. Hookshot's public format notes were consulted; no Hookshot or Longshot source code was intentionally incorporated during this work. The provenance of the complete codebase remains to be reviewed.
 
+## Projects using HookyMod code
+
+The following independent third-party projects incorporate parts of HookyMod's codebase (such as the `.zs` zstd dictionary stack and SARC/BFRES archive handlers) under the terms of the [HookyMod Noncommercial License 1.0](LICENSE):
+
+- **[Yeetshot](https://github.com/Yeetbot159/Yeetshot)** (an Xbox/D3D12 fork of [Longshot](https://git.magicbean.dev/MagicBeanDev/Longshot)): uses vendored HookyMod `.zs` and SARC/BFRES routines in its ROMFS texture and BFRES model optimizers (`scripts/romfs-optimise/hookymod/` and `scripts/model-optimise/`).
+
+> [!NOTE]
+> Listing a project here acknowledges the reuse of specific components and does not imply endorsement, shared maintenance, or compatibility between HookyMod and third-party tools. Each project remains governed by its own terms alongside the noncommercial conditions applicable to HookyMod's files.
+
 ## Support the project
 
 Voluntary donations with no goods, services, access or other benefits in return are welcome but never required to obtain or use the software.
